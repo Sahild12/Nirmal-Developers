@@ -30,7 +30,7 @@ A modern and responsive construction company website built using React and Tailw
 Clone the repository:
 
 ```bash
-git clone https://github.com/SagarKale18/Nirmal-Developers.git
+git clone https://github.com/Sahild12/Nirmal-Developers.git
 ```
 
 Navigate to the project folder:
@@ -80,10 +80,10 @@ nirmaldeveloper@gmail.com
 
 ## Author
 
-Sagar Kale
+Sahil Dalavi
 
 GitHub:
-https://github.com/SagarKale18
+https://github.com/Sahild12
 
 ## License
 
